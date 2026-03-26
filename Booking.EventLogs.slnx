@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Booking.EventLogs.API/Booking.EventLogs.API.csproj" />
+  <Project Path="Booking.EventLogs.Application/Booking.EventLogs.Application.csproj" />
+  <Project Path="Booking.EventLogs.Domain/Booking.EventLogs.Domain.csproj" />
+  <Project Path="Booking.EventLogs.Infrastructure/Booking.EventLogs.Infrastructure.csproj" />
+</Solution>
